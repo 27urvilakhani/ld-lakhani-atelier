@@ -1,19 +1,22 @@
-# React + Vite
+# LD Lakhani Atelier — Tailoring Management App
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A full-stack tailoring studio management application built for real-world operations, deployed live on the web and packaged as an installable Android app.
 
-Currently, two official plugins are available:
+**Live Web App:** https://lakhani-atelier.web.app  
+**Repository:** https://github.com/27urvilakhani/ld-lakhani-atelier
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
+- **Frontend:** React, Vite, Tailwind CSS v4
+- **Backend & Hosting:** Firebase (Authentication, Cloud Firestore, Hosting)
+- **Mobile:** Capacitor (Android) & Android Studio
 
-## React Compiler
+## Key Features
+- **Tailor & Customer Workflows:** Dedicated workspaces for studio management, appointments, and customer onboarding
+- **Real-Time Data:** Cloud Firestore sync for appointments, orders, and in-app chat
+- **Studio Tools:** Appointment calendar, analytics dashboard, QR code tools, tailor dummy diagram, and AI style recommender
+- **Cross-Platform:** Runs seamlessly as a hosted web app and as a native Android APK
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
-
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Running Locally
+```bash
+npm install
+npm run dev
